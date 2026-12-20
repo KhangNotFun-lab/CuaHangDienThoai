@@ -9,7 +9,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>21</maven.compiler.release>
-        <exec.mainClass>com.mycompany.quanlycuahangdienthoai.QuanLyCuaHangDienThoai</exec.mainClass>
+        <exec.mainClass>com.mycompany.cuahangdienthoai.CuaHangDienThoai</exec.mainClass>
     </properties>
 
     <dependencies>
